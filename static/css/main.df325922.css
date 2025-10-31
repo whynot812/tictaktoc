@@ -1,0 +1,2 @@
+body{background:#f3f3f3;font-family:Arial,Helvetica,sans-serif;justify-content:center;padding-top:40px}.game,body{display:flex}.game{gap:24px}.game-board{margin-right:20px}.board-row{display:flex}.square{background:#fff;border:2px solid #333;cursor:pointer;font-size:28px;font-weight:700;height:64px;margin:4px;outline:none;width:64px}.square-winning{background:#ffd54f}.game-info{min-width:180px}.status{font-weight:700}.restart,.status{margin-bottom:12px}.restart{cursor:pointer;padding:6px 10px}.current-move{font-weight:700}
+/*# sourceMappingURL=main.df325922.css.map*/
